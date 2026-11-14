@@ -1,30 +1,39 @@
-<h1 align="center">Hi 👋🏻, I'm Kévin Dérécusson</h1>
-<h3 align="center">A happy creator of IT solutions with agile methodologies from France.</h3>
-
-What I can do your you ? :
-
-- Set up a development environment using virtual environments and Visual Studio Code.
-- Manage a project with **agile methodologies** and prototype a technical solution with domain models and mock-ups.
-- Create web applications using the **Django** and **Django REST frameworks**.
-- Develop a secure **PostgreSQL** database.
-- Enhance applications with **testing**, **debugging**, and **refactoring**.
-- Use technologies like GitHub, Postman, **HTML**, **CSS**, **JavaScript**, and **CircleCI**.
-- ...and much more!
-
-💬 If you want to discuss, feel free to reach me at **kevin.derecusson@outlook.fr** or with the following social networks :
-
-<h3 align="left">Connect with me</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/kevin-derecusson/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="kévin-dérécusson-3a24111b7" height="30" width="40" /></a>
-<a href="https://twitter.com/kevinderecusson" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="kderecusson" height="30" width="40" /></a>
-<a href="https://discord.com/invite/#2845" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="2845" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://store.steampowered.com/app/5412670/?utm_source=github&utm_medium=profile">
+    <img src="/2-3-billion-banner.jpg" alt="2.3 Billion" width="720">
+  </a>
 </p>
 
-<h3 align="left">Languages and Tools</h3>
-<p align="left"> 
-<a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> 
-<a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> 
-<a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> 
+<h1 align="center">Kevin Derecusson</h1>
+<p align="center">Solo game developer from France, making my first game in Godot.</p>
+
+<p align="center">
+  <a href="https://store.steampowered.com/app/5412670/?utm_source=github&utm_medium=profile"><img src="https://img.shields.io/badge/Steam-Wishlist-171a21?style=for-the-badge&logo=steam&logoColor=white" alt="Wishlist on Steam"></a>
+  <a href="https://kevinderecusson.itch.io/23-billion"><img src="https://img.shields.io/badge/itch.io-Play_the_demo-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white" alt="Play the demo on itch.io"></a>
+</p>
+
+---
+
+<img src="/2-3-billion-icon.png" alt="" width="72" align="left">
+
+### 2.3 Billion
+
+You start with one spark and 30 seconds on the clock. Grab as many as you can. Speed up, dash, pull everything in at once, and at every reset, pick a new perk: each one changes how you play. A short, intense game. First goal: 2.3 billion. Of what? I’ll let you find out.
+
+**Out on Steam November 27, 2026.** The browser demo is free.
+
+### Before games
+
+Python and Django developer, now IT project manager with a UX design focus.
+The repositories below are my training projects.
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django">
+</p>
+
+### Contact
+
+<p>
+  <a href="mailto:contact@kevinderecusson.com"><img src="https://img.shields.io/badge/Email-FF6B2C?style=flat-square&logo=maildotru&logoColor=white" alt="Email"></a>
 </p>
